@@ -317,7 +317,7 @@ void searchRental()
             cout << ((foundFlag) ? "" : "ID not found\n");
             cout << "continue searching? type Y or N : ";
             cin >> continueSearch;
-        } while (continueSearch != 'n' && continueSearch != 'N' && continueSearch == 'y' && continueSearch == 'Y');
+        } while (continueSearch != 'n' && continueSearch != 'N' && continueSearch == 'y' || continueSearch == 'Y');
     }
     else
     {
